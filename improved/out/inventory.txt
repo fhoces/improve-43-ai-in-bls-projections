@@ -1,0 +1,14 @@
+Sheets: Matrix, Field Descriptions
+Sheet Matrix: 115,977 rows, 14 columns
+Repeated industry-occupation pairs: 0; rows with no 2023 or 2033 value: 0
+Rows by industry type and occupation type:
+  industry Line item, occupation Line item: 35,256
+  industry Line item, occupation Summary: 26,811
+  industry Summary, occupation Line item: 34,123
+  industry Summary, occupation Summary: 19,787
+TE1000 (Total employment): 1,113 rows, 832 detailed occupations
+TE1100 (Self-employed workers): 882 rows, 627 detailed occupations
+TE1200 (Total wage and salary employment): 1,113 rows, 832 detailed occupations
+Detailed (Line item) industries: 291. Their totals add up to 140,213.6 thousand in 2023, against 158,140.9 in TE1200.
+Software developers (15-1252), 2023: detailed industries shown add up to 1,605.1, TE1200 is 1,672.7. The rest is in cells the agency does not show (notes 1 and 2 of the sheet Field Descriptions).
+The workbook marks rows only as Line item or Summary. It gives no level, so the tree of industries cannot be read from it.

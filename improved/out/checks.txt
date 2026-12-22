@@ -1,0 +1,96 @@
+1. Vintage check: article Tables 1 to 4 (22 rows) and the conclusion's two percents against the
+   matrix's total rows (TE1000). Rule: levels and change equal to 0.1 thousand, percent equal to the printed digit.
+   00-0000 Total, all occupations                        2023 167849.8 / 167849.8; 2033 174589.0 / 174589.0; pct 4.0 / 4.0: match
+   15-1200 Computer occupations                          2023 5021.8 / 5021.8; 2033 5608.5 / 5608.5; pct 11.7 / 11.7: match
+   15-1242 Database administrators                       2023 80.5 / 80.5; 2033 87.1 / 87.1; pct 8.2 / 8.2: match
+   15-1243 Database architects                           2023 61.4 / 61.4; 2033 68.0 / 68.0; pct 10.8 / 10.8: match
+   15-1252 Software developers                           2023 1692.1 / 1692.1; 2033 1995.7 / 1995.7; pct 17.9 / 17.9: match
+   23-0000 Legal occupations                             2023 1394.4 / 1394.4; 2033 1446.2 / 1446.2; pct 3.7 / 3.7: match
+   23-1011 Lawyers                                       2023 859.0 / 859.0; 2033 903.3 / 903.3; pct 5.2 / 5.2: match
+   23-2011 Paralegals and legal assistants               2023 366.2 / 366.2; 2033 370.5 / 370.5; pct 1.2 / 1.2: match
+   13-0000 Business and financial operations occupations 2023 10977.2 / 10977.2; 2033 11738.5 / 11738.5; pct 6.9 / 6.9: match
+   13-1031 Claims adjusters, examiners, and investigator 2023 345.2 / 345.2; 2033 330.0 / 330.0; pct -4.4 / -4.4: match
+   13-1032 Insurance appraisers, auto damage             2023 10.5 / 10.5; 2033 9.5 / 9.5; pct -9.2 / -9.2: match
+   13-2031 Budget analysts                               2023 50.8 / 50.8; 2033 52.7 / 52.7; pct 3.9 / 3.9: match
+   13-2041 Credit analysts                               2023 73.7 / 73.7; 2033 70.8 / 70.8; pct -3.9 / -3.9: match
+   13-2051 Financial and investment analysts             2023 347.4 / 347.4; 2033 380.5 / 380.5; pct 9.5 / 9.5: match
+   13-2052 Personal financial advisors                   2023 321.0 / 321.0; 2033 375.9 / 375.9; pct 17.1 / 17.1: match
+   17-0000 Architecture and engineering occupations      2023 2639.7 / 2639.7; 2033 2819.7 / 2819.7; pct 6.8 / 6.8: match
+   17-2011 Aerospace engineers                           2023 68.9 / 68.9; 2033 73.0 / 73.0; pct 6.0 / 6.0: match
+   17-2051 Civil engineers                               2023 341.8 / 341.8; 2033 363.9 / 363.9; pct 6.5 / 6.5: match
+   17-2071 Electrical engineers                          2023 189.1 / 189.1; 2033 206.3 / 206.3; pct 9.1 / 9.1: match
+   17-2072 Electronics engineers, except computer        2023 98.7 / 98.7; 2033 107.6 / 107.6; pct 9.1 / 9.1: match
+   17-3021 Aerospace engineering and operations technolo 2023 11.0 / 11.0; 2033 11.9 / 11.9; pct 7.9 / 7.9: match
+   17-3023 Electrical and electronic engineering technol 2023 99.6 / 99.6; 2033 102.6 / 102.6; pct 3.0 / 3.0: match
+   31-9094 Medical transcriptionists                     2023 nan / 54.5; 2033 nan / 51.9; pct -4.7 / -4.7: match
+   43-4051 Customer service representatives              2023 nan / 2954.6; 2033 nan / 2805.8; pct -5.0 / -5.0: match
+   Result: 24 of 24 match.
+
+2. Identity check: the code with the implied change factors returns the matrix's 2033 totals.
+   Rule set before the work (the verdict): 0.1 thousand for every row, groups included.
+   Second rule (set after the first run, an explanation only, reasons in out/choices.tsv): 0.2 thousand for detailed
+   occupations, 0.5 for groups, 3.0 for the all-occupations total. The published total row (TE1000)
+   is itself rounded and equals self-employed (TE1100) plus wage and salary (TE1200) only to 0.1;
+   one industry (112000) has no unassigned employment in 2023 and 0.4 thousand in 2033, which no
+   factor can reproduce; 205 occupations have no self-employed row (1.4 thousand in all).
+   00-0000: 2023 167847.60 / 167849.8; 2033 174587.82 / 174589.0: first rule MISS, second rule match
+   15-1200: 2023 5021.60 / 5021.8; 2033 5608.42 / 5608.5: first rule MISS, second rule match
+   15-1242: 2023 80.50 / 80.5; 2033 87.20 / 87.1: first rule MISS, second rule match
+   15-1243: 2023 61.40 / 61.4; 2033 68.00 / 68.0: first rule match, second rule match
+   15-1252: 2023 1692.10 / 1692.1; 2033 1995.70 / 1995.7: first rule match, second rule match
+   23-0000: 2023 1394.40 / 1394.4; 2033 1446.20 / 1446.2: first rule match, second rule match
+   23-1011: 2023 859.10 / 859.0; 2033 903.30 / 903.3: first rule match, second rule match
+   23-2011: 2023 366.20 / 366.2; 2033 370.50 / 370.5: first rule match, second rule match
+   13-0000: 2023 10977.30 / 10977.2; 2033 11738.36 / 11738.5: first rule MISS, second rule match
+   13-1031: 2023 345.20 / 345.2; 2033 330.00 / 330.0: first rule match, second rule match
+   13-1032: 2023 10.50 / 10.5; 2033 9.50 / 9.5: first rule match, second rule match
+   13-2031: 2023 50.70 / 50.8; 2033 52.70 / 52.7: first rule match, second rule match
+   13-2041: 2023 73.70 / 73.7; 2033 70.80 / 70.8: first rule match, second rule match
+   13-2051: 2023 347.40 / 347.4; 2033 380.50 / 380.5: first rule match, second rule match
+   13-2052: 2023 321.00 / 321.0; 2033 376.00 / 375.9: first rule MISS, second rule match
+   17-0000: 2023 2639.80 / 2639.7; 2033 2819.82 / 2819.7: first rule MISS, second rule match
+   17-2011: 2023 68.90 / 68.9; 2033 73.00 / 73.0: first rule match, second rule match
+   17-2051: 2023 341.70 / 341.8; 2033 363.80 / 363.9: first rule match, second rule match
+   17-2071: 2023 189.10 / 189.1; 2033 206.30 / 206.3: first rule match, second rule match
+   17-2072: 2023 98.70 / 98.7; 2033 107.60 / 107.6: first rule match, second rule match
+   17-3021: 2023 11.00 / 11.0; 2033 11.90 / 11.9: first rule match, second rule match
+   17-3023: 2023 99.60 / 99.6; 2033 102.60 / 102.6: first rule match, second rule match
+   31-9094: 2023 54.50 / 54.5; 2033 52.00 / 51.9: first rule MISS, second rule match
+   43-4051: 2023 2954.60 / 2954.6; 2033 2805.81 / 2805.8: first rule match, second rule match
+   Verdict under the rule set before the work (0.1 thousand, every row): 17 of 24 match; 20 of 24 if the group rows
+   are allowed 0.5 (the tolerance first coded, which was wrong). The check
+   fell short and is reported as it is, nothing tuned. The second rule is an explanation of the misses, not the verdict.
+   All 832 detailed occupations: largest absolute gap 2023 0.10, 2033 0.27 thousand.
+   Detailed occupations more than 0.1 thousand off in either year: 83 of 832.
+
+3. Diagnostic (not a match, not an effect of AI): 2033 employment with 2023 staffing shares held fixed
+   in every industry, the matrix's 2033 industry totals, self-employed as published. The gap to the
+   published percent is the change in staffing patterns from all causes in the agency's projection.
+   Published percent: the matrix's own column. The residual industry RESID holds 17,927.3 of
+   158,140.9 thousand wage and salary jobs in 2023 (11 percent) and grows at one blended rate;
+   levels are rounded to 0.1 thousand. Gaps under about one point are noise where the residual share
+   is near 0.1 or the occupation is small.
+   00-0000 Total, all occupations                        published    4.0%  fixed shares    4.0%  staffing   -0.0 pts  (residual share nan)
+   15-1200 Computer occupations                          published   11.7%  fixed shares    9.4%  staffing   +2.3 pts  (residual share nan)
+   15-1242 Database administrators                       published    8.2%  fixed shares    7.5%  staffing   +0.7 pts  (residual share 0.11)
+   15-1243 Database architects                           published   10.8%  fixed shares   10.1%  staffing   +0.7 pts  (residual share 0.10)
+   15-1252 Software developers                           published   17.9%  fixed shares   12.0%  staffing   +5.9 pts  (residual share 0.04)
+   23-0000 Legal occupations                             published    3.7%  fixed shares    2.4%  staffing   +1.3 pts  (residual share nan)
+   23-1011 Lawyers                                       published    5.2%  fixed shares    2.7%  staffing   +2.5 pts  (residual share 0.04)
+   23-2011 Paralegals and legal assistants               published    1.2%  fixed shares    2.1%  staffing   -0.9 pts  (residual share 0.02)
+   13-0000 Business and financial operations occupations published    6.9%  fixed shares    5.2%  staffing   +1.7 pts  (residual share nan)
+   13-1031 Claims adjusters, examiners, and investigator published   -4.4%  fixed shares    2.7%  staffing   -7.1 pts  (residual share 0.04)
+   13-1032 Insurance appraisers, auto damage             published   -9.2%  fixed shares    1.5%  staffing  -10.7 pts  (residual share 0.02)
+   13-2031 Budget analysts                               published    3.9%  fixed shares    3.5%  staffing   +0.4 pts  (residual share 0.07)
+   13-2041 Credit analysts                               published   -3.9%  fixed shares    3.3%  staffing   -7.2 pts  (residual share 0.10)
+   13-2051 Financial and investment analysts             published    9.5%  fixed shares    8.3%  staffing   +1.2 pts  (residual share 0.09)
+   13-2052 Personal financial advisors                   published   17.1%  fixed shares   11.1%  staffing   +6.0 pts  (residual share 0.03)
+   17-0000 Architecture and engineering occupations      published    6.8%  fixed shares    4.4%  staffing   +2.4 pts  (residual share nan)
+   17-2011 Aerospace engineers                           published    6.0%  fixed shares    4.4%  staffing   +1.6 pts  (residual share 0.03)
+   17-2051 Civil engineers                               published    6.5%  fixed shares    4.4%  staffing   +2.1 pts  (residual share 0.05)
+   17-2071 Electrical engineers                          published    9.1%  fixed shares    5.5%  staffing   +3.6 pts  (residual share 0.13)
+   17-2072 Electronics engineers, except computer        published    9.1%  fixed shares    3.9%  staffing   +5.2 pts  (residual share 0.03)
+   17-3021 Aerospace engineering and operations technolo published    7.9%  fixed shares    4.6%  staffing   +3.3 pts  (residual share 0.06)
+   17-3023 Electrical and electronic engineering technol published    3.0%  fixed shares    5.1%  staffing   -2.1 pts  (residual share 0.07)
+   31-9094 Medical transcriptionists                     published   -4.7%  fixed shares    3.3%  staffing   -8.0 pts  (residual share 0.12)
+   43-4051 Customer service representatives              published   -5.0%  fixed shares    3.2%  staffing   -8.2 pts  (residual share 0.08)

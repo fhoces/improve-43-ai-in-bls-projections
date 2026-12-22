@@ -1,0 +1,5 @@
+Tests of the errors found in the second check
+a factor line that matches no cell stops the run: passed
+a repeated factor line stops the run: passed
+factors that push an industry's shares above 1 stop the run: passed
+the identity verdict counts every row at 0.1 thousand: passed

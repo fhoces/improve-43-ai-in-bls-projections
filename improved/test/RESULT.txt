@@ -1,0 +1,16 @@
+Test of occ_stage.py on made-up files (MADE UP, FOR EXECUTION ONLY)
+others: every industry keeps its projected total: passed
+others: shares of every industry add up to 1: passed
+others: the planted factor lowers its share: passed
+others: industries with no factor keep base shares: passed
+others: self-employment is added to the occupation total: passed
+others: no row for the pseudo-occupation in the totals: passed
+all: every industry keeps its projected total: passed
+all: shares of every industry add up to 1: passed
+all: the planted factor lowers its share: passed
+all: industries with no factor keep base shares: passed
+all: self-employment is added to the occupation total: passed
+all: no row for the pseudo-occupation in the totals: passed
+others: the planted cell keeps exactly base share times factor: passed
+all: the planted cell ends above base share times factor (it is scaled too): passed
+no factors: every cell grows with its industry: passed
